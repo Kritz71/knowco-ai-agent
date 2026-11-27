@@ -1,0 +1,21 @@
+
+{
+  "iphone 15": {
+    "name": "iPhone 15",
+    "price": 59999,
+    "currency": "INR",
+    "category": "Smartphone"
+  },
+  "samsung s24": {
+    "name": "Samsung Galaxy S24",
+    "price": 64999,
+    "currency": "INR",
+    "category": "Smartphone"
+  },
+  "macbook air m3": {
+    "name": "MacBook Air M3",
+    "price": 114900,
+    "currency": "INR",
+    "category": "Laptop"
+  }
+}
