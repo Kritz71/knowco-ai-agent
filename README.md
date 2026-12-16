@@ -6,10 +6,10 @@ KnowCo is a beginner-friendly local AI agent built using Python and Ollama. It c
 
 - Local AI inference using Ollama.
 - Function calling (tool use).
-- Product lookup from a local JSON database.
-- Handles products that are not found.
-- Automated tests using pytest.
-- No paid AI API key required.
+- Product lookup from a local JSON database
+- Handles products that are not found
+- Automated tests using pytest
+- No paid AI API key required
 
 ## Tech Stack
 
